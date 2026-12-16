@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "note": "设计资产索引（aidev-design 第 4 步先读此文件）。路径相对框架根：仓库内为 design-lab/src/…；原生插件内构建时复制为 design/assets/lab/…（见每项 plugin_file）。status 字段如实标注完成情况，未交付项不得当作已有资产使用。",
+  "styles": {
+    "status": "delivered",
+    "count": 6,
+    "dir": "design/styles",
+    "ids": ["apple-spatial", "precision-workspace", "spatial-intelligence", "refined-mobile", "immersive-motion", "editorial-modernism"],
+    "files_per_style": ["README.md", "SPEC.md", "MOTION.md", "tokens.json", "tokens.css"],
+    "tokens_css_scope": "[data-style=\"<id>\"]，项目可直接引入",
+    "decision_doc": "design/DESIGN-INTELLIGENCE.md"
+  },
+  "motion": {
+    "status": "delivered",
+    "system": "design/motion/MOTION-SYSTEM.md",
+    "count": 14,
+    "ids": ["M01", "M02", "M03", "M04", "M05", "M06", "M07", "M08", "M09", "M10", "M11", "M12", "M13", "M14"]
+  },
+  "sources": [
+    { "id": "components", "name": "12 类组件", "file": "design-lab/src/views/Components.tsx", "plugin_file": "design/assets/lab/Components.tsx", "runtime": "React + CSS（消费 --lab-* 语义令牌，一套代码六套皮肤）", "sections": ["导航及侧边栏", "信息卡片", "搜索及筛选", "数据表格", "弹窗及底部浮层", "表单及输入控件", "加载·空·错误状态", "空间感数据卡片", "动态统计图表", "节点及关系线", "企业关系图谱交互组件", "AI 对话及工作流组件"] },
+    { "id": "graph-canvas", "name": "图谱交互组件", "file": "design-lab/src/lib/GraphCanvas.tsx", "plugin_file": "design/assets/lab/GraphCanvas.tsx", "runtime": "React + SVG + rAF，零依赖", "layouts": ["layered", "radial", "force"], "interactions": ["点击节点聚焦并弱化无关节点", "点击空白取消聚焦", "滚轮以指针为中心缩放", "拖拽平移", "布局切换 FLIP 插值", "复位按钮"], "verification": "DOM 级已验证（渲染/类名/零运行时错误）；点击级自动化未完成" },
+    { "id": "graph-layout", "name": "图谱布局算法", "file": "design-lab/src/lib/graph.ts", "plugin_file": "design/assets/lab/graph.ts", "runtime": "纯 TS，无 DOM 依赖" },
+    { "id": "motion-utils", "name": "动效工具", "file": "design-lab/src/lib/motion.ts", "plugin_file": "design/assets/lab/motion.ts", "runtime": "React hooks（useInView/useCountUp/useFlip）+ 缓动函数" },
+    { "id": "lab-skin", "name": "语义令牌皮肤层", "file": "design-lab/src/styles/lab.css", "plugin_file": "design/assets/lab/lab.css", "runtime": "CSS（--lab-* 别名层 + m-* 动效类 + reduced-motion）" }
+  ],
+  "preview": {
+    "design_lab": "框架仓库可选组件 design-lab/（pnpm dev → http://127.0.0.1:5180），不在插件内；仅有插件时在项目内实现并真实预览自测"
+  },
+  "component_entries": {
+    "status": "empty",
+    "dir": "design/assets/components",
+    "count": 0,
+    "note": "按 components/README.md 归档的已验收组件条目，目前 0 条，随首个真实项目复用后归档"
+  },
+  "solutions": {
+    "status": "empty",
+    "dir": "design/assets/design-solutions",
+    "count": 0,
+    "note": "经真实视觉验收的跨项目成功方案，目前 0 条，随首个真实项目验收后归档"
+  },
+  "layout_patterns": {
+    "status": "not_delivered",
+    "note": "独立的跨风格布局模式库未交付；现有布局指引为各风格 SPEC.md 第 6 节“内容布局模式”。登记为后续增强项"
+  }
+}

@@ -1,0 +1,23 @@
+/* Editorial Modernism 设计令牌｜作用域 [data-style="editorial-modernism"] */
+[data-style="editorial-modernism"] {
+  --em-paper: #FAF9F6; --em-paper-deep: #F1EFE9;
+  --em-ink: #17161A; --em-ink-2: #524F54; --em-ink-3: #8B878E;
+  --em-rule: #D8D5CC; --em-rule-strong: #17161A;
+  --em-accent: #9A3412;
+  --em-selection: rgba(154, 52, 18, 0.18);
+
+  --em-font-heading: "Noto Serif SC", Georgia, "Songti SC", serif;
+  --em-font-body: "Noto Serif SC", Georgia, "Songti SC", serif;
+  --em-font-mono: "JetBrains Mono", Consolas, monospace;
+  --em-fs-hero: 48px; --em-fs-h1: 36px; --em-fs-h2: 26px; --em-fs-h3: 20px;
+  --em-fs-body: 17px; --em-lh-body: 1.8; --em-fs-sub: 15px; --em-fs-caption: 13px;
+
+  --em-margin: 96px; --em-block: 64px; --em-measure: 68ch;
+  --em-r: 0;
+  --em-t-enter: 240ms; --em-t-hover: 150ms;
+}
+[data-style="editorial-modernism"][data-theme="dark"] {
+  --em-paper: #17161A; --em-paper-deep: #201E23;
+  --em-ink: #EDEBE4; --em-ink-2: #B4B0B6; --em-ink-3: #8B878E;
+  --em-rule: #3A383E; --em-rule-strong: #EDEBE4;
+}

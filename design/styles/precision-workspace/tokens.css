@@ -1,0 +1,27 @@
+/* Precision Workspace 设计令牌｜作用域 [data-style="precision-workspace"]（暗色默认） */
+[data-style="precision-workspace"] {
+  --pw-bg: #0F1115; --pw-panel: #161A22; --pw-panel-raised: #1B2029;
+  --pw-border: #232936; --pw-border-strong: #2E3644;
+  --pw-ink: #E6EAF2; --pw-ink-2: #8A93A6; --pw-ink-3: #5A6474;
+  --pw-accent: #4C8DFF; --pw-accent-tint: rgba(76, 141, 255, 0.1);
+  --pw-success: #3FB68B; --pw-warn: #E5A50A; --pw-danger: #E5484D;
+
+  --pw-font-ui: Inter, "PingFang SC", "Microsoft YaHei UI", system-ui, sans-serif;
+  --pw-font-mono: "JetBrains Mono", "SF Mono", Consolas, monospace;
+  --pw-fs-page: 20px; --pw-fs-section: 15px; --pw-fs-body: 13px; --pw-fs-small: 12px; --pw-fs-micro: 11px; --pw-fs-mono: 12.5px;
+
+  --pw-row-h: 32px; --pw-toolbar-h: 40px; --pw-control-h: 28px;
+  --pw-sidebar-w: 240px; --pw-sidebar-collapsed: 48px;
+  --pw-r-control: 4px; --pw-r-panel: 6px;
+  --pw-shadow-overlay: 0 8px 24px rgba(0, 0, 0, 0.24);
+
+  --pw-ease: cubic-bezier(0, 0, 0.2, 1);
+  --pw-t-feedback: 100ms; --pw-t-overlay-in: 140ms; --pw-t-overlay-out: 100ms; --pw-t-panel: 160ms;
+}
+[data-style="precision-workspace"][data-theme="light"] {
+  --pw-bg: #F7F8FA; --pw-panel: #FFFFFF; --pw-panel-raised: #FFFFFF;
+  --pw-border: #E3E6EB; --pw-border-strong: #C9CED6;
+  --pw-ink: #1A2230; --pw-ink-2: #5A6474; --pw-ink-3: #98A1B0;
+  --pw-accent: #2563EB; --pw-accent-tint: rgba(37, 99, 235, 0.08);
+  --pw-success: #0E8A5F; --pw-warn: #B45309; --pw-danger: #C92A2F;
+}

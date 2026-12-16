@@ -1,0 +1,6 @@
+# 跨平台行尾：脚本必须保持 LF（Linux 服务器可用）；其余按平台惯例
+*.sh text eol=lf
+lib.sh text eol=lf
+VERSION text eol=lf
+*.md text
+*.json text

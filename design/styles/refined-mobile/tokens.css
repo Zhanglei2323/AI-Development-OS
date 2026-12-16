@@ -1,0 +1,29 @@
+/* Refined Mobile 设计令牌｜作用域 [data-style="refined-mobile"]（亮色默认） */
+[data-style="refined-mobile"] {
+  --rm-bg: #F2F2F7;
+  --rm-surface: #FFFFFF;
+  --rm-surface-2: #F7F7FA;
+  --rm-separator: rgba(60, 60, 67, 0.12);
+  --rm-ink: #0A0A0C; --rm-ink-2: #6C6C70;
+  --rm-accent: #007AFF;
+  --rm-success: #34C759; --rm-warn: #FF9F0A; --rm-danger: #FF3B30;
+
+  --rm-font: -apple-system, "PingFang SC", "HarmonyOS Sans", "Segoe UI", sans-serif;
+  --rm-fs-large-title: 34px; --rm-fs-page-title: 22px; --rm-fs-body: 17px;
+  --rm-fs-sub: 15px; --rm-fs-footnote: 13px; --rm-fs-tab: 11px;
+
+  --rm-margin: 20px; --rm-group-gap: 24px; --rm-card-pad: 16px;
+  --rm-row-h: 52px; --rm-touch: 44px; --rm-tab-h: 56px; --rm-btn-h: 52px; --rm-input-h: 48px;
+  --rm-r-card: 16px; --rm-r-sheet: 20px; --rm-r-btn: 12px; --rm-r-pill: 999px;
+  --rm-shadow-card: 0 2px 12px rgba(0, 0, 0, 0.04);
+  --rm-material: blur(16px);
+
+  --rm-ease-main: cubic-bezier(0.32, 0.72, 0, 1);
+  --rm-t-press: 120ms; --rm-t-sheet: 360ms; --rm-t-page: 280ms; --rm-t-toggle: 260ms; --rm-t-enter: 420ms;
+}
+[data-style="refined-mobile"][data-theme="dark"] {
+  --rm-bg: #000000; --rm-surface: #1C1C1E; --rm-surface-2: #2C2C2E;
+  --rm-separator: rgba(84, 84, 88, 0.6);
+  --rm-ink: #F5F5F7; --rm-ink-2: #98989F;
+  --rm-accent: #0A84FF; --rm-success: #30D158; --rm-warn: #FFD60A; --rm-danger: #FF453A;
+}

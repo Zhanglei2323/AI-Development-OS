@@ -1,0 +1,26 @@
+/* Spatial Intelligence 设计令牌｜作用域 [data-style="spatial-intelligence"] */
+[data-style="spatial-intelligence"] {
+  --si-canvas: #07090D;
+  --si-canvas-radial: radial-gradient(ellipse 80% 60% at 50% 40%, #0B0F16 0%, #07090D 100%);
+  --si-panel: rgba(13, 17, 23, 0.88);
+  --si-panel-border: rgba(148, 163, 184, 0.16);
+  --si-grid-line: rgba(148, 163, 184, 0.08);
+  --si-ink: #E2E8F0; --si-ink-2: #94A3B8;
+  --si-node-1: #6EE7FF; --si-node-2: #A78BFA; --si-node-3: #F0ABFC;
+  --si-node-4: #FCD34D; --si-node-5: #6EE7B7; --si-node-other: #64748B;
+  --si-edge: rgba(148, 163, 184, 0.28); --si-edge-flow: rgba(110, 231, 255, 0.9);
+  --si-danger: #F87171; --si-warn: #FBBF24; --si-success: #34D399;
+
+  --si-font-ui: Inter, "PingFang SC", system-ui, sans-serif;
+  --si-font-mono: "JetBrains Mono", Consolas, monospace;
+  --si-fs-canvas-title: 22px; --si-fs-panel-title: 15px; --si-fs-body: 14px;
+  --si-fs-caption: 12px; --si-fs-node-label: 12px; --si-fs-mono: 12px;
+
+  --si-panel-legend-w: 260px; --si-panel-detail-w: 320px;
+  --si-r-panel: 12px; --si-r-chip: 6px;
+  --si-shadow-panel: 0 8px 32px rgba(0, 0, 0, 0.4);
+  --si-material: blur(12px);
+
+  --si-ease-spatial: cubic-bezier(0.22, 1, 0.36, 1);
+  --si-t-zoom: 240ms; --si-t-focus: 400ms; --si-t-layout: 600ms; --si-t-panel: 320ms;
+}

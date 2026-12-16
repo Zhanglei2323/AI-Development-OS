@@ -1,0 +1,24 @@
+/* Immersive Motion 设计令牌｜作用域 [data-style="immersive-motion"] */
+[data-style="immersive-motion"] {
+  --im-stage: #0A0A0B; --im-stage-alt: #121216;
+  --im-ink: #F4F2ED; --im-ink-dim: #A8A49C;
+  --im-accent: #FF5C38;
+  --im-hairline: rgba(244, 242, 237, 0.16);
+  --im-success: #3ECF8E; --im-warn: #FFB224; --im-danger: #FF6B6B;
+
+  --im-font-display: "Space Grotesk", Optima, "PingFang SC", sans-serif;
+  --im-font-body: -apple-system, "PingFang SC", "Segoe UI", sans-serif;
+  --im-fs-display-xl: clamp(56px, 9vw, 128px);
+  --im-fs-display: clamp(40px, 6vw, 80px);
+  --im-fs-section: clamp(28px, 4vw, 48px);
+  --im-fs-body: 17px;
+  --im-measure: 720px;
+
+  --im-r-base: 8px; --im-r-media: 4px;
+  --im-shadow-media: 0 32px 80px rgba(0, 0, 0, 0.5);
+
+  --im-ease-reveal: cubic-bezier(0.16, 1, 0.3, 1);
+  --im-ease-move: cubic-bezier(0.65, 0, 0.35, 1);
+  --im-t-section: 900ms; --im-t-transition: 1200ms; --im-t-shared: 1000ms;
+  --im-t-counter: 800ms; --im-t-item: 600ms; --im-t-stagger: 80ms; --im-t-cta: 240ms;
+}

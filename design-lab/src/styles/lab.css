@@ -1,0 +1,159 @@
+@import "tailwindcss";
+
+/* ============================================================
+   Design Lab 语义别名层：一套组件 → 六套风格皮肤
+   组件只引用 --lab-*；各风格把自有令牌映射到语义层。
+   ============================================================ */
+[data-style="apple-spatial"] {
+  --lab-bg: var(--as-bg); --lab-surface: var(--as-surface-solid); --lab-surface-2: var(--as-surface-sunken);
+  --lab-ink: var(--as-ink); --lab-ink-2: var(--as-ink-2); --lab-ink-3: var(--as-ink-3);
+  --lab-border: var(--as-hairline); --lab-accent: var(--as-accent);
+  --lab-success: var(--as-success); --lab-warn: var(--as-warn); --lab-danger: var(--as-danger);
+  --lab-r-card: var(--as-r-card); --lab-r-btn: var(--as-r-control); --lab-r-pill: var(--as-r-pill);
+  --lab-shadow-card: var(--as-shadow-sm); --lab-shadow-hover: var(--as-shadow-md); --lab-shadow-overlay: var(--as-shadow-lg);
+  --lab-font: var(--as-font); --lab-fs-body: var(--as-fs-body); --lab-fs-title: var(--as-fs-title); --lab-fs-caption: var(--as-fs-caption);
+  --lab-ease: var(--as-ease-main); --lab-ease-2: var(--as-ease-std);
+  --lab-t: var(--as-t-feedback); --lab-t-enter: var(--as-t-enter); --lab-t-overlay: var(--as-t-overlay);
+  --lab-glass: var(--as-material); --lab-glass-bg: var(--as-surface);
+}
+[data-style="precision-workspace"] {
+  --lab-bg: var(--pw-bg); --lab-surface: var(--pw-panel); --lab-surface-2: var(--pw-panel-raised);
+  --lab-ink: var(--pw-ink); --lab-ink-2: var(--pw-ink-2); --lab-ink-3: var(--pw-ink-3);
+  --lab-border: var(--pw-border); --lab-accent: var(--pw-accent);
+  --lab-success: var(--pw-success); --lab-warn: var(--pw-warn); --lab-danger: var(--pw-danger);
+  --lab-r-card: var(--pw-r-panel); --lab-r-btn: var(--pw-r-control); --lab-r-pill: 4px;
+  --lab-shadow-card: none; --lab-shadow-hover: none; --lab-shadow-overlay: var(--pw-shadow-overlay);
+  --lab-font: var(--pw-font-ui); --lab-fs-body: var(--pw-fs-body); --lab-fs-title: var(--pw-fs-section); --lab-fs-caption: var(--pw-fs-small);
+  --lab-ease: var(--pw-ease); --lab-ease-2: var(--pw-ease);
+  --lab-t: var(--pw-t-feedback); --lab-t-enter: 140ms; --lab-t-overlay: var(--pw-t-overlay-in);
+  --lab-glass: none; --lab-glass-bg: var(--pw-panel);
+}
+[data-style="spatial-intelligence"] {
+  --lab-bg: var(--si-canvas); --lab-surface: var(--si-panel); --lab-surface-2: #11161F;
+  --lab-ink: var(--si-ink); --lab-ink-2: var(--si-ink-2); --lab-ink-3: #64748B;
+  --lab-border: var(--si-panel-border); --lab-accent: var(--si-node-1);
+  --lab-success: var(--si-success); --lab-warn: var(--si-warn); --lab-danger: var(--si-danger);
+  --lab-r-card: var(--si-r-panel); --lab-r-btn: 10px; --lab-r-pill: 999px;
+  --lab-shadow-card: var(--si-shadow-panel); --lab-shadow-hover: 0 12px 44px rgba(0,0,0,0.5); --lab-shadow-overlay: 0 24px 64px rgba(0,0,0,0.55);
+  --lab-font: var(--si-font-ui); --lab-fs-body: var(--si-fs-body); --lab-fs-title: var(--si-fs-panel-title); --lab-fs-caption: var(--si-fs-caption);
+  --lab-ease: var(--si-ease-spatial); --lab-ease-2: var(--si-ease-spatial);
+  --lab-t: 160ms; --lab-t-enter: 420ms; --lab-t-overlay: var(--si-t-panel);
+  --lab-glass: var(--si-material); --lab-glass-bg: var(--si-panel);
+}
+[data-style="refined-mobile"] {
+  --lab-bg: var(--rm-bg); --lab-surface: var(--rm-surface); --lab-surface-2: var(--rm-surface-2);
+  --lab-ink: var(--rm-ink); --lab-ink-2: var(--rm-ink-2); --lab-ink-3: var(--rm-ink-2);
+  --lab-border: var(--rm-separator); --lab-accent: var(--rm-accent);
+  --lab-success: var(--rm-success); --lab-warn: var(--rm-warn); --lab-danger: var(--rm-danger);
+  --lab-r-card: var(--rm-r-card); --lab-r-btn: var(--rm-r-btn); --lab-r-pill: var(--rm-r-pill);
+  --lab-shadow-card: var(--rm-shadow-card); --lab-shadow-hover: 0 6px 20px rgba(0,0,0,0.08); --lab-shadow-overlay: 0 -8px 40px rgba(0,0,0,0.18);
+  --lab-font: var(--rm-font); --lab-fs-body: var(--rm-fs-body); --lab-fs-title: var(--rm-fs-page-title); --lab-fs-caption: var(--rm-fs-footnote);
+  --lab-ease: var(--rm-ease-main); --lab-ease-2: var(--rm-ease-main);
+  --lab-t: var(--rm-t-press); --lab-t-enter: var(--rm-t-enter); --lab-t-overlay: var(--rm-t-sheet);
+  --lab-glass: var(--rm-material); --lab-glass-bg: rgba(255,255,255,0.86);
+}
+[data-style="immersive-motion"] {
+  --lab-bg: var(--im-stage); --lab-surface: #16161A; --lab-surface-2: var(--im-stage-alt);
+  --lab-ink: var(--im-ink); --lab-ink-2: var(--im-ink-dim); --lab-ink-3: #6E6B66;
+  --lab-border: var(--im-hairline); --lab-accent: var(--im-accent);
+  --lab-success: var(--im-success); --lab-warn: var(--im-warn); --lab-danger: var(--im-danger);
+  --lab-r-card: var(--im-r-base); --lab-r-btn: var(--im-r-base); --lab-r-pill: 999px;
+  --lab-shadow-card: var(--im-shadow-media); --lab-shadow-hover: 0 40px 96px rgba(0,0,0,0.55); --lab-shadow-overlay: 0 40px 96px rgba(0,0,0,0.6);
+  --lab-font: var(--im-font-body); --lab-font-display: var(--im-font-display);
+  --lab-fs-body: var(--im-fs-body); --lab-fs-title: var(--im-fs-section); --lab-fs-caption: 13px;
+  --lab-ease: var(--im-ease-reveal); --lab-ease-2: var(--im-ease-move);
+  --lab-t: 240ms; --lab-t-enter: var(--im-t-section); --lab-t-overlay: var(--im-t-transition);
+  --lab-glass: none; --lab-glass-bg: #16161A;
+}
+[data-style="editorial-modernism"] {
+  --lab-bg: var(--em-paper); --lab-surface: var(--em-paper); --lab-surface-2: var(--em-paper-deep);
+  --lab-ink: var(--em-ink); --lab-ink-2: var(--em-ink-2); --lab-ink-3: var(--em-ink-3);
+  --lab-border: var(--em-rule); --lab-accent: var(--em-accent);
+  --lab-success: var(--em-success); --lab-warn: var(--em-warn); --lab-danger: var(--em-danger);
+  --lab-r-card: 0; --lab-r-btn: 0; --lab-r-pill: 0;
+  --lab-shadow-card: none; --lab-shadow-hover: none; --lab-shadow-overlay: none;
+  --lab-font: var(--em-font-body); --lab-font-display: var(--em-font-heading);
+  --lab-fs-body: var(--em-fs-body); --lab-fs-title: var(--em-fs-h2); --lab-fs-caption: var(--em-fs-caption);
+  --lab-ease: ease; --lab-ease-2: ease;
+  --lab-t: 150ms; --lab-t-enter: 240ms; --lab-t-overlay: 240ms;
+  --lab-glass: none; --lab-glass-bg: var(--em-paper);
+}
+
+/* ============ Lab 基础 ============ */
+.lab-root { background: var(--lab-bg); color: var(--lab-ink); font-family: var(--lab-font); min-height: 100vh; transition: background 240ms ease, color 240ms ease; }
+.lab-card { background: var(--lab-surface); border-radius: var(--lab-r-card); box-shadow: var(--lab-shadow-card); border: 1px solid var(--lab-border); }
+.lab-btn { border-radius: var(--lab-r-btn); transition: transform var(--lab-t) var(--lab-ease), background var(--lab-t) var(--lab-ease), box-shadow var(--lab-t) var(--lab-ease), color var(--lab-t) var(--lab-ease); }
+.lab-btn:active { transform: scale(0.97); }
+.lab-btn-primary { background: var(--lab-accent); color: #fff; }
+.lab-btn-ghost { background: var(--lab-surface-2); color: var(--lab-ink); border: 1px solid var(--lab-border); }
+.lab-chip { border-radius: var(--lab-r-pill); border: 1px solid var(--lab-border); color: var(--lab-ink-2); transition: all var(--lab-t) var(--lab-ease); }
+.lab-chip[data-on="1"] { background: var(--lab-accent); border-color: var(--lab-accent); color: #fff; }
+.lab-input { background: var(--lab-surface-2); border-radius: var(--lab-r-btn); border: 1px solid var(--lab-border); color: var(--lab-ink); }
+.lab-input:focus { outline: none; border-color: var(--lab-accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--lab-accent) 25%, transparent); }
+.lab-sep { background: var(--lab-border); }
+
+/* ============ 动效模式 M01-M14 ============ */
+/* M01 微交互（按压已由 .lab-btn:active 覆盖；hover 上浮） */
+.m01-hover { transition: transform var(--lab-t) var(--lab-ease), box-shadow var(--lab-t) var(--lab-ease); }
+.m01-hover:hover { transform: translateY(-2px); box-shadow: var(--lab-shadow-hover); }
+
+/* M02/M06 入场（useInView 加 .in） */
+.m-enter { opacity: 0; transform: translateY(14px); transition: opacity var(--lab-t-enter) var(--lab-ease), transform var(--lab-t-enter) var(--lab-ease); }
+.m-enter.in { opacity: 1; transform: translateY(0); }
+.m-stagger > * { opacity: 0; transform: translateY(12px); transition: opacity 420ms var(--lab-ease), transform 420ms var(--lab-ease); }
+.m-stagger.in > * { opacity: 1; transform: none; }
+.m-stagger.in > *:nth-child(1){transition-delay:.0s}.m-stagger.in > *:nth-child(2){transition-delay:40ms}
+.m-stagger.in > *:nth-child(3){transition-delay:80ms}.m-stagger.in > *:nth-child(4){transition-delay:120ms}
+.m-stagger.in > *:nth-child(5){transition-delay:160ms}.m-stagger.in > *:nth-child(6){transition-delay:200ms}
+.m-stagger.in > *:nth-child(7){transition-delay:240ms}.m-stagger.in > *:nth-child(8){transition-delay:280ms}
+
+/* M03/M04/M06 FLIP 容器 */
+.flip-item { transition: transform 360ms var(--lab-ease); }
+
+/* M05 浮层 */
+.m-sheet-mask { background: rgba(0,0,0,0.4); opacity: 0; transition: opacity 240ms ease; }
+.m-sheet-mask.in { opacity: 1; }
+.m-sheet { transform: translateY(100%); transition: transform var(--lab-t-overlay) var(--lab-ease); }
+.m-sheet.in { transform: translateY(0); }
+.m-dialog { opacity: 0; transform: scale(0.96) translateY(8px); transition: opacity var(--lab-t-overlay) var(--lab-ease), transform var(--lab-t-overlay) var(--lab-ease); }
+.m-dialog.in { opacity: 1; transform: scale(1) translateY(0); }
+
+/* M07 数据过渡：计数由 JS；柱/弧由 CSS 变量插值 */
+.grow-bar { transition: height 600ms var(--lab-ease); }
+
+/* M09 关系线绘制 */
+.draw-line { stroke-dasharray: var(--len, 300); stroke-dashoffset: var(--len, 300); transition: stroke-dashoffset 700ms ease-in-out; }
+.draw-line.in { stroke-dashoffset: 0; }
+
+/* M10 流动 */
+.flow-line { stroke-dasharray: 6 10; animation: flowdash 1.6s linear infinite; }
+@keyframes flowdash { to { stroke-dashoffset: -16; } }
+
+/* M13 呼吸辉光 */
+.breath { animation: breath 2.4s ease-in-out infinite; }
+@keyframes breath { 0%,100% { box-shadow: 0 0 14px var(--glow, transparent); } 50% { box-shadow: 0 0 30px var(--glow, transparent); } }
+
+/* M14 3D 交互 */
+.scene3d { perspective: 1000px; }
+.card3d { transform-style: preserve-3d; transition: transform 500ms var(--lab-ease); }
+.scene3d:hover .card3d { transform: rotateX(8deg) rotateY(-10deg) translateZ(24px); }
+
+/* 减少动态效果 */
+@media (prefers-reduced-motion: reduce) {
+  .m-enter,.m-stagger>*,.flip-item,.m-sheet,.m-dialog,.draw-line,.grow-bar { transition-duration: 1ms !important; }
+  .flow-line,.breath { animation: none !important; }
+  .card3d { transform: none !important; }
+}
+
+/* 图谱画布 */
+.graph-canvas { background: var(--si-canvas-radial); touch-action: none; cursor: grab; }
+.graph-canvas:active { cursor: grabbing; }
+.gnode { cursor: pointer; transition: opacity 240ms ease, r 240ms ease; }
+.gedge { transition: opacity 240ms ease; }
+
+/* 电话框（案例C） */
+.phone-frame { width: 390px; height: 844px; border-radius: 44px; border: 10px solid #1B1B1F; overflow: hidden; position: relative; background: #000; box-shadow: 0 40px 100px rgba(0,0,0,0.35); }
+
+/* 滚动条（lab 工具界面） */
+.lab-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.lab-scroll::-webkit-scrollbar-thumb { background: var(--lab-border); border-radius: 4px; }

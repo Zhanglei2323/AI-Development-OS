@@ -1,0 +1,6 @@
+0ca7a1b88f86b1fec8ed520b532a55698bc0f9a6dc3911b7fbcce38ad98c162b  Development-Director-0.3.0-beta.2.zip
+86d973b11f73a24e46f39d720cc4ebe6fbbd7b67fa4540a19d574b8cf9f74bf1  Director-Acceptance-Input-0.3.0-beta.2.zip
+aee7336f4d57c46caccc769e0c3bc47a9ae4c62e44f85f0fc349c99649240d34  aidev-os-portable-0.3.0-beta.2.zip
+61a1091eb1ed1e192b648026715c00361dae23f3d4458a087b65d5bc7dbf4a43  aidev-os-plugin-0.3.0-beta.2.zip
+6a00297f794c96b39d2f9bf10881a78d1f8a38f8f8d88c516013c993d5e51f8b  aidev-os-portable-0.2.3-beta.1.zip
+b4a2537a1d8baee3ac849f38b1e80a5b11492cd2f1af0e047ee8fa6943361c86  aidev-os-plugin-0.2.3-beta.1.zip
